@@ -1,0 +1,50 @@
+{
+    "name": "reachinbox-onebox",
+    "version": "1.0.0",
+    "description": "Real-Time AI Email Onebox - Intelligent email management with AI categorization and RAG-powered suggestions",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "ts-node src/index.ts",
+        "docker:up": "docker-compose up -d",
+        "docker:down": "docker-compose down",
+        "docker:logs": "docker-compose logs -f",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "email",
+        "ai",
+        "imap",
+        "elasticsearch",
+        "vector-database",
+        "rag",
+        "gemini",
+        "typescript"
+    ],
+    "author": "ReachInbox Team",
+    "license": "MIT",
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "type": "commonjs",
+    "devDependencies": {
+        "@types/express": "^5.0.3",
+        "@types/node": "^24.8.1",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "@elastic/elasticsearch": "^9.1.1",
+        "@google/generative-ai": "^0.24.1",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "helmet": "^8.1.0",
+        "morgan": "^1.10.1",
+        "node-imap": "^0.9.6",
+        "pino": "^10.1.0",
+        "qdrant-client": "^0.0.1",
+        "winston": "^3.18.3"
+    }
+}
